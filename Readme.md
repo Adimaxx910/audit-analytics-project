@@ -25,5 +25,32 @@ financial, operational, and compliance risks using data analysis, automation, an
 ## Dashboard Preview
 Power BI dashboard file is available in the `dashboards/` folder.
 
+## Audit Findings Summary
+
+Total transactions analyzed:-- {1200}
+
+High-risk transactions identified:  -- (25.92%)
+
+Risk peaked in -2025-12-13	,2025-01-28 ,2025-05-26 ,2025-11-19,2025-05-11,2025-06-01,2025-10-15,2025-07-28
+
+Root Causes Identified
+
+Top 3 vendors contributed ~ 20.62% of total risk
+
+Small group of employees triggered repeated violations
+
+Common fraud patterns:
+
+Duplicate payments   
+
+Weekend transactions
+
+High-value amount breaches
+
+Business Impact
+
+₹4,05,29,751 worth of transactions flagged as high risk
+
+Vendor concentration presents financial and compliance risk
 ## Author
 Adithya G
