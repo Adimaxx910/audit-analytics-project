@@ -26,12 +26,9 @@ This type of analysis helps:
 ---
 ## DAshboars -PowerBI
 
-## Monthly Risk Trend 
-```text
+
 <img width="878" height="500" alt="powerbi_auditanalytics" src="https://github.com/user-attachments/assets/f5c34050-68cf-4067-aec9-e6067492ed52" />
 
-## Vendors Risk Trend 
-```text
 
 <img width="882" height="492" alt="Powerbi_vendorriskpage2" src="https://github.com/user-attachments/assets/9db80225-9c04-41f7-8ae8-c48412c03fc8" />
 
