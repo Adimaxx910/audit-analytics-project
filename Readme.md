@@ -70,9 +70,7 @@ Business Impact
 ₹4,05,29,751 worth of transactions flagged as high risk
 
 Vendor concentration presents financial and compliance risk
-## Author
-Adithya G
-=======
+
 ---
 
 ## Tools & Technologies
@@ -158,7 +156,7 @@ This logic can be easily extended for real audit rules.
 ## About Me
 
 **Adithya**
-MIS Executive | Aspiring Data Analyst
+Data Analyst
 📍 Bangalore, India
 
 **Skills:** Excel, SQL, Power BI, Python, Data Analytics, Audit Analytics
